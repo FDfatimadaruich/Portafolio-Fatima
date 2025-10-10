@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export const About = () => {
   return (
-    <section id="about" className="py-32 bg-gradient-to-b from-black via-gray-900 to-black text-center px-6 text-white">
+    <section id="about" className="py-25 bg-gradient-to-b from-black via-gray-900 to-black text-center px-6 text-white">
       <motion.h2
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}

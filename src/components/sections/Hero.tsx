@@ -7,7 +7,8 @@ import { RoleCarousel } from "../ui/RoleCarousel";
 
 export const Hero = () => {
   return (
-    <section className="relative h-screen flex flex-col justify-center items-center text-center px-6 bg-black text-white overflow-hidden">
+    <section className="relative min-h-[70vh] flex flex-col justify-center items-center text-center px-6 bg-black text-white overflow-hidden" id="home">
+
    
       <div className="absolute w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[150px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
 
@@ -40,7 +41,7 @@ export const Hero = () => {
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 1, duration: 1 }}
-        className="mt-10 flex gap-6"
+        className="mt-10 grid-cols-1 md:grid-cols-3 gap-6 grid"
       >
         <Button
           asChild

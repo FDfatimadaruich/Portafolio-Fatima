@@ -64,7 +64,7 @@ export const Projects = () => {
         {projects.map((project, index) => (
           <motion.div
             key={index}
-            className="group bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-500 cursor-pointer"
+            className="group bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-500 cursor-pointer p-4"
             whileHover={{ scale: 1.05 }}
           >
             <div className="relative w-full h-64">
@@ -72,7 +72,7 @@ export const Projects = () => {
                 src={project.image}
                 alt={project.title}
                 fill
-                className="object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500"
+                className="object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 rounded-2xl"
               />
             </div>
             <div className="p-6">
